@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8"><!--enables special characters-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--makes it resposive-->
+
+  <title>Expense Manager</title>
+  <link rel="stylesheet" href="style.css"><!--external linking of css stylesheet-->
+</head>
+
+<body>
+<div class="app"><!--main container for the whole app-->
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <h2>FinTrack</h2>
+
+  <ul>
+    <li class="active"><a href="index.html">🏠 Dashboard</a></li>
+    <li><a href="transactions.html">💳 Transactions</a></li>
+    <li><a href="analytics.html">📊 Analytics</a></li>
+    <li><a href="settings.html">⚙ Settings</a></li>
+    <li><a href="profile.html">👤 Profile</a></li>
+  </ul>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+<!-- TOPBAR -->
+<header class="topbar">
+<h1>Expense Dashboard</h1>
+</header>
+
+<!-- CARDS -->
+<section class="cards">
+  <div class="card balance">
+    <h3>Total Balance</h3>
+    <p class="amount">₹0</p>
+  </div>
+
+  <div class="card income">
+    <h3>Total Income</h3>
+    <p class="amount">₹0</p>
+  </div>
+
+  <div class="card expense">
+    <h3>Total Expense</h3>
+    <p class="amount">₹0</p>
+  </div>
+</section>
+
+<!-- BUDGET -->
+<section class="budget">
+
+  <div class="budget-header">
+    <h3>Monthly Budget</h3>
+
+    <button id="change-budget-btn" class="budget-btn">
+      Change Budget
+    </button>
+  </div>
+
+  <div class="progress-bar">
+    <div class="progress"></div>
+  </div>
+
+  <p>₹0 spent of ₹20000</p>
+
+</section>
+
+<!-- ADD TRANSACTION -->
+<section class="add-transaction">
+<h3>Add Transaction</h3>
+
+<form id="transaction-form"><!--form to take user input-->
+
+  <input type="text" id="desc" placeholder="Description" required>
+  <input type="number" id="amount" placeholder="Amount" required>
+
+  <!-- TYPE DROPDOWN -->
+  <select id="type">
+    <option value="Income">Income</option>
+    <option value="Expense">Expense</option>
+  </select>
+
+  <!-- CATEGORY DROPDOWN -->
+  <select id="category">
+    <option>Food</option>
+    <option>Transport</option>
+    <option>Shopping</option>
+    <option>Entertainment</option>
+  </select>
+
+  <button type="submit">Add Transaction</button>
+</form>
+</section>
+
+<!-- RECENT TRANSACTIONS -->
+<section class="transactions">
+<h3>Recent Transactions</h3>
+
+<table>
+<thead>
+  <tr>
+    <th>Name</th>
+    <th>Category</th>
+    <th>Amount</th>
+    <th>Action</th> <!-- ✅ ADD THIS -->
+  </tr>
+</thead>
+
+  <tbody id="dashboard-list"></tbody><!--important for JS-->
+
+</table>
+
+</section>
+
+</main>
+</div>
+
+<script src="script.js"></script><!--linking javascript file-->
+
+</body>
+</html>

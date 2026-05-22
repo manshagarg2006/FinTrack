@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactions</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<div class="app">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <h2>FinTrack</h2>
+    <ul>
+        <li><a href="index.html">🏠 Dashboard</a></li>
+        <li class="active"><a href="transactions.html">💳 Transactions</a></li>
+        <li><a href="analytics.html">📊 Analytics</a></li>
+        <li><a href="settings.html">⚙ Settings</a></li>
+        <li><a href="profile.html">👤 Profile</a></li>
+    </ul>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+
+<header class="topbar">
+<h1>All Transactions</h1>
+</header>
+
+<section class="transactions">
+<table>
+<thead>
+  <tr>
+    <th>Name</th>
+    <th>Category</th>
+    <th>Amount</th>
+    <th>Action</th> <!-- ✅ ADD THIS -->
+  </tr>
+</thead>
+
+<tbody id="transaction-list"></tbody>
+</table>
+</section>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

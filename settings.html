@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta charset="UTF-8"><!--enables special character-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--makes it responsive-->
+    <title>Settings</title>
+    <link rel="stylesheet" href="style.css"><!--external linking for css stylesheet-->
+
+</head>
+
+<body>
+<div class="app">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+    <h2>FinTrack</h2>
+    <ul>
+        <li><a href="index.html">🏠 Dashboard</a></li>
+        <li><a href="transactions.html">💳 Transactions</a></li>
+        <li><a href="analytics.html">📊 Analytics</a></li>
+        <li class="active"><a href="settings.html">⚙ Settings</a></li>
+        <li><a href="profile.html">👤 Profile</a></li>
+    </ul>
+</aside>
+
+<!-- Main -->
+<main class="main">
+
+<header class="topbar">
+    <h1>Account Settings</h1>
+</header>
+
+<!-- Settings Form -->
+<section class="add-transaction">
+    <h3>Profile Settings</h3>
+
+    <form id="settings-form">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+
+        <select id="currency">
+            <option value="INR">Currency: INR (₹)</option>
+            <option value="USD">USD ($)</option>
+            <option value="EUR">EUR (€)</option>
+        </select>
+
+        <select id="budget-type">
+            <option value="monthly">Monthly Budget</option>
+            <option value="weekly">Weekly Budget</option>
+        </select>
+
+        <button type="submit">Save Settings</button>
+    </form>
+
+</section>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

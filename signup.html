@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="auth-container">
+  <div class="auth-box">
+
+    <h2>Create Account</h2>
+
+    <form id="signup-form">
+
+  <input type="text" id="name" placeholder="Full Name" required>
+
+  <input type="email" id="email" placeholder="Email" required>
+
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+
+  <input type="text" id="city" placeholder="City" required>
+
+  <input type="password" id="password" placeholder="Password" required>
+
+  <button type="submit">Sign Up</button>
+
+</form>
+
+    <p>Already have an account? <a href="login.html">Login</a></p>
+
+  </div>
+</div>
+
+<script>
+document.getElementById("signup-form").addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  let name = document.getElementById("name").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let phone = document.getElementById("phone").value.trim();
+  let city = document.getElementById("city").value.trim();
+  let password = document.getElementById("password").value;
+
+  let users = JSON.parse(localStorage.getItem("users")) || {};
+
+  if (users[email]) {
+    alert("User already exists!");
+    return;
+  }
+
+  users[email] = {
+    name: name,
+    phone: phone,
+    city: city,
+    password: password,
+    transactions: []
+  };
+
+  localStorage.setItem("users", JSON.stringify(users));
+
+  alert("Account created!");
+  window.location.href = "login.html";
+});
+</script>
+
+</body>
+</html>

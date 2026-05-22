@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8"><!--enables special character-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--makes it responsive-->
+    <title>Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="app">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <h2>FinTrack</h2>
+    <ul>
+        <li><a href="index.html">🏠 Dashboard</a></li>
+        <li><a href="transactions.html">💳 Transactions</a></li>
+        <li class="active"><a href="analytics.html">📊 Analytics</a></li>
+        <li><a href="settings.html">⚙ Settings</a></li>
+        <li><a href="profile.html">👤 Profile</a></li>
+    </ul>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+<header class="topbar">
+    <h1>Spending Analytics</h1>
+</header>
+
+<!-- SUMMARY CARDS (same style as before) -->
+<section class="cards">
+    <div class="card expense">
+        <h3>Total Spending</h3>
+        <p id="total-spend">₹0</p>
+    </div>
+
+    <div class="card balance">
+        <h3>Top Category</h3>
+        <p id="top-category">-</p>
+    </div>
+
+    <div class="card income">
+        <h3>Transactions</h3>
+        <p id="total-count">0</p>
+    </div>
+</section>
+
+<!-- NEW BAR GRAPH -->
+<section class="analytics">
+
+    <div class="analytics-header">
+        <h3>Spending & Income Graph</h3>
+    </div>
+
+    <div class="graph-wrapper">
+        <div id="bar-container"></div>
+    </div>
+
+    <div class="analytics-summary" id="analytics-summary"></div>
+
+</section>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

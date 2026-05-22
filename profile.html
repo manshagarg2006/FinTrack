@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"><!--enables special character-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--makes it responsive-->
+  <title>Profile</title>
+  <link rel="stylesheet" href="style.css"><!--external linking of css stylesheet-->
+</head>
+
+<body>
+<div class="app">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <h2>FinTrack</h2>
+  <ul>
+    <li><a href="index.html">🏠 Dashboard</a></li>
+    <li><a href="transactions.html">💳 Transactions</a></li>
+    <li><a href="analytics.html">📊 Analytics</a></li>
+    <li><a href="settings.html">⚙ Settings</a></li>
+    <li class="active"><a href="profile.html">👤 Profile</a></li>
+  </ul>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+<header class="topbar">
+  <h1>My Profile</h1>
+</header>
+
+<section class="profile-section">
+  <div class="profile-card">
+
+    <div class="avatar">👤</div>
+
+    <!-- 🔥 DYNAMIC DATA -->
+    <h2 id="profile-name">User</h2>
+    <p class="email" id="profile-email">user@email.com</p>
+
+    <div class="profile-info">
+      <p><strong>Currency:</strong> <span id="profile-currency">INR (₹)</span></p>
+      <p><strong>Budget Type:</strong> <span id="profile-budget">Monthly</span></p>
+      <p><strong>Member Since:</strong> <span id="profile-year">2025</span></p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
